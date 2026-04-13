@@ -1,1 +1,3 @@
 # Prueba
+
+![Punto certificado 1](https://github.com/TuAmigoPapilla/Imagenes/blob/90776555e7f5a841b737ae621aaaadcf5fc3b5fa/cables%20usados%20para%20la%20certificadora%201.png)
